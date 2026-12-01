@@ -22,6 +22,7 @@ Bibtex: "@ARTICLE{9092984,\r
 
   \  doi={10.1109/ACCESS.2020.2994466}}"
 Summary:
+Category: "[[Algorithms]]"
 ---
 Theoretical basis of autonomous drone operation given an area with unknown number of help requesters and rescuers within the same area 
 

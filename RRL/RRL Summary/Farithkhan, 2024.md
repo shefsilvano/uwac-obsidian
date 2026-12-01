@@ -11,3 +11,4 @@ Year: "2024"
 ---
 [[Improving_FANET_Communication_with_a_QoS_Optimized_Location-Aided_Routing_Protocol.pdf]]
 
+might be connected to [[[Trotta, 2020]]

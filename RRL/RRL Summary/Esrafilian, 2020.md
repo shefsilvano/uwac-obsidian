@@ -30,3 +30,5 @@ tags:
   - DIY
   - Algorithm
 ---
+[[Algorithms]]
+Involves clustering

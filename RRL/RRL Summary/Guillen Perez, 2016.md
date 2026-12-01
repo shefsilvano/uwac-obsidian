@@ -2,7 +2,7 @@
 Title: "[[WiFi_networks_on_drones.pdf]]"
 Author/s: Guillen-Perez, Sanchez-Ibarra, Cano, Sanchez-Aarnoutse, Garcia-Haro
 Publication: ITU Kaleidoscope
-Category:
+Category: "[[UAV Comm Protocol]]"
 Summary:
 Reading Status:
 Citation: 'A. Guillen-Perez, R. Sanchez-Iborra, M. -D. Cano, J. C. Sanchez-Aarnoutse and J. Garcia-Haro, "WiFi networks on drones," 2016 ITU Kaleidoscope: ICTs for a Sustainable World (ITU WT), Bangkok, Thailand, 2016, pp. 1-8, doi: 10.1109/ITU-WT.2016.7805730.'
@@ -58,7 +58,6 @@ Experimented on different drone height under LOS conditions with consideration o
 > ([[WiFi_networks_on_drones.pdf#page=3&selection=185,0,189,46&color=yellow|p.3]])
 > This mode deploys a network within the coverage area of a central device (the access point, AP), ==which interconnects all nodes composing the system and acts as a gateway towards an external network (e.g., Internet).== 
 
-
 ### Ad-hoc Mode 
 
 > ([[WiFi_networks_on_drones.pdf#page=3&selection=227,1,256,19&color=yellow|p.3]])
@@ -66,6 +65,8 @@ Experimented on different drone height under LOS conditions with consideration o
 
 * dynamic routing that eliminates the coverage constraint 
 * BATMAN ad hoc routing protocol which has superior performance under heavy traffic loads [23]
+
+However [[Towards_Enhancement_of_Network_Communication_Architectures_and_Routing_Protocols_for_FANETs_A_Survey.pdf|this study]] contradicts the UAV ad hoc definition by arguing that it still is a star topology, which has a point of failure within the network (gateway)
 
 >[!note] Important Tools for Metrics 
 >* iPerf3 tool to obtain network metrics 

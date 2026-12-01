@@ -1,12 +1,9 @@
 ## Communication Layer 
 
-
-
-# Basis for Ad hoc networking 
-[[Wireless Ad Hoc Network of MANET_ VANET_ FANET and SANET A Review.pdf]]
-
-
 [[Towards_Enhancement_of_Network_Communication_Architectures_and_Routing_Protocols_for_FANETs_A_Survey.pdf]]
+
+
+# [[Wireless Ad Hoc Network of MANET_ VANET_ FANET and SANET A Review.pdf]]
 
 ### Problems in WANET 
 WANET (Wireless Ad hoc network) - MANET, FANET, VANET, SANET 
@@ -43,6 +40,8 @@ Mobility models in ad hoc networks describe ==how mobile nodes change their loca
 **Intra and Inter-cluster communication**
 Intra cluster - within the cluster comms protocol 
 Inter - with other clusters 
+[[Arafat, 2019]]
+[[Towards_Enhancement_of_Network_Communication_Architectures_and_Routing_Protocols_for_FANETs_A_Survey.pdf]]
 
 ## ESP-WIFI-MESH and painlessMesh 
 

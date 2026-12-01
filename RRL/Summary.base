@@ -15,6 +15,7 @@ views:
       - Year
       - Category
       - Publication
+      - tags
     sort:
       - property: Author/s
         direction: ASC
