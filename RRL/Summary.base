@@ -17,10 +17,10 @@ views:
       - Publication
       - tags
     sort:
+      - property: Year
+        direction: ASC
       - property: Author/s
         direction: ASC
-      - property: Year
-        direction: DESC
       - property: Title
         direction: DESC
     columnSize:

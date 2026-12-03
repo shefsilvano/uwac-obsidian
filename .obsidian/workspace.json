@@ -6,48 +6,35 @@
       {
         "id": "2981eeb943199c3b",
         "type": "tabs",
-        "dimension": 68.73177842565597,
+        "dimension": 34.98542274052478,
         "children": [
           {
-            "id": "1e1b14fca1253b07",
+            "id": "0ae29a0387f915f1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "RRL/Notes/UAV Comm Protocol.md",
-                "mode": "source",
-                "source": false
+                "file": "RRL/Summary.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "UAV Comm Protocol"
+              "icon": "lucide-table",
+              "title": "Summary"
             }
           },
           {
-            "id": "5add37cdf30050c6",
+            "id": "c02067bbd3c8e914",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "RRL/RRL Summary/Erdelj 2017.md",
-                "mode": "source",
-                "source": false
+                "file": "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
+                "page": 6,
+                "left": 172,
+                "top": 734,
+                "zoom": 1.34
               },
-              "icon": "lucide-file",
-              "title": "Erdelj 2017"
-            }
-          },
-          {
-            "id": "71e7b99dd2e7e516",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/De Felice, 2014.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "De Felice, 2014"
+              "icon": "lucide-file-text",
+              "title": "Autonomous_UAV-aided_Mesh_Wireless_Networks"
             }
           },
           {
@@ -56,38 +43,68 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/RRL Summary/Rabahi, 2023.md",
+                "file": "RRL/RRL Summary/Roy 2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rabahi, 2023"
+              "title": "Roy 2026"
             }
           },
           {
-            "id": "79799ba255fd9a20",
+            "id": "3d174a0bb31a25ea",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/RRL Summary/Bhatia 2022.md",
+                "file": "RRL/RRL Summary/Younas 2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bhatia 2022"
+              "title": "Younas 2026"
+            }
+          },
+          {
+            "id": "fe34fc560ba34772",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
+                "page": 5,
+                "left": -3,
+                "top": 740,
+                "zoom": 1.5
+              },
+              "icon": "lucide-file-text",
+              "title": "UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications"
+            }
+          },
+          {
+            "id": "cb7d70dfa2d0a8a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/Notes/FANET.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FANET"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "a2e57b1f00961a1c",
         "type": "tabs",
-        "dimension": 31.268221574344025,
+        "dimension": 65.01457725947522,
         "children": [
           {
-            "id": "2f102fc0524e18dd",
+            "id": "3070303f01c9aa0f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -101,154 +118,128 @@
             }
           },
           {
-            "id": "508a4a43eaf78457",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Arafat, 2019.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Arafat, 2019"
-            }
-          },
-          {
-            "id": "03889abbc04d8659",
-            "type": "leaf",
-            "dimension": 14.285714285714286,
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/Improving_FANET_Communication_with_a_QoS_Optimized_Location-Aided_Routing_Protocol.pdf",
-                "page": 1,
-                "left": -3,
-                "top": 824,
-                "zoom": 0.9
-              },
-              "icon": "lucide-file-text",
-              "title": "Improving_FANET_Communication_with_a_QoS_Optimized_Location-Aided_Routing_Protocol"
-            }
-          },
-          {
-            "id": "82c569c0aec60b40",
-            "type": "leaf",
-            "dimension": 33.333333333333336,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Erdelj 2017.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Erdelj 2017"
-            }
-          },
-          {
-            "id": "d34fa9e4d952430c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/Help_from_the_Sky_Leveraging_UAVs_for_Disaster_Management.pdf",
-                "page": 7,
-                "left": 13,
-                "top": 628,
-                "zoom": 0.8981481481481481
-              },
-              "icon": "lucide-file-text",
-              "title": "Help_from_the_Sky_Leveraging_UAVs_for_Disaster_Management"
-            }
-          },
-          {
-            "id": "fc28a57a224aaecd",
-            "type": "leaf",
-            "dimension": 20,
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/Towards_Enhancement_of_Network_Communication_Architectures_and_Routing_Protocols_for_FANETs_A_Survey.pdf",
-                "page": 4,
-                "left": 189,
-                "top": 692,
-                "zoom": 2.1
-              },
-              "icon": "lucide-file-text",
-              "title": "Towards_Enhancement_of_Network_Communication_Architectures_and_Routing_Protocols_for_FANETs_A_Survey"
-            }
-          },
-          {
-            "id": "3070303f01c9aa0f",
-            "type": "leaf",
-            "dimension": 16.666666666666668,
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models.pdf",
-                "page": 1,
-                "left": -4,
-                "top": 597,
-                "zoom": 1.9
-              },
-              "icon": "lucide-file-text",
-              "title": "A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models"
-            }
-          },
-          {
-            "id": "44fdefdd75dd1177",
-            "type": "leaf",
-            "dimension": 14.285714285714286,
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/Bio-inspired multi-hop clustering algorithm for FANET.pdf",
-                "page": 1,
-                "left": -31,
-                "top": 797,
-                "zoom": 0.47624967162081183
-              },
-              "icon": "lucide-file-text",
-              "title": "Bio-inspired multi-hop clustering algorithm for FANET"
-            }
-          },
-          {
             "id": "d614a75c7398a50a",
             "type": "leaf",
-            "dimension": 12.5,
             "state": {
               "type": "pdf",
               "state": {
                 "file": "RRL/__Sources/Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf",
                 "page": 1,
-                "left": -31,
+                "left": 28,
                 "top": 795,
-                "zoom": 0.4772727272727273
+                "zoom": 1.1
               },
               "icon": "lucide-file-text",
               "title": "Survey_of_Important_Issues_in_UAV_Communication_Networks"
             }
           },
           {
-            "id": "2a7f2d3d4479d026",
+            "id": "583c28b7cbe71eab",
             "type": "leaf",
-            "dimension": 11.11111111111111,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/Drone/Drone RRL Summary.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Drone RRL Summary"
+            }
+          },
+          {
+            "id": "1adc3acca0773f80",
+            "type": "leaf",
+            "dimension": 25,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Guillen Perez, 2016.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guillen Perez, 2016"
+            }
+          },
+          {
+            "id": "77c58a3756f87a5a",
+            "type": "leaf",
+            "dimension": 20,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "5235b91e781f849b",
+            "type": "leaf",
+            "dimension": 16.666666666666668,
             "state": {
               "type": "pdf",
               "state": {
-                "file": "RRL/__Sources/Towards_Secure_Wireless_Mesh_Networks_for_UAV_Swarm_Connectivity_Current_Threats_Research_and_Opportunities.pdf",
-                "page": 1,
-                "left": -32,
-                "top": 795,
-                "zoom": 0.4632352941176471
+                "file": "RRL/RRL Summary/Field_Trial_of_Drones_with_an_Aerial_Wireless_Mesh_Network_Control_System.pdf",
+                "page": 4,
+                "left": -17,
+                "top": 34,
+                "zoom": 1.0294117647058822
               },
               "icon": "lucide-file-text",
-              "title": "Towards_Secure_Wireless_Mesh_Networks_for_UAV_Swarm_Connectivity_Current_Threats_Research_and_Opportunities"
+              "title": "Field_Trial_of_Drones_with_an_Aerial_Wireless_Mesh_Network_Control_System"
+            }
+          },
+          {
+            "id": "d4cca624729d9510",
+            "type": "leaf",
+            "dimension": 14.285714285714286,
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "RRL/Summary.base",
+                "viewName": "View"
+              },
+              "icon": "lucide-table",
+              "title": "Summary"
+            }
+          },
+          {
+            "id": "8d416a144a61a40e",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "RRL/__Sources/Architecture_for_Drone_Assisted_Emergency_Ad-hoc_Network_for_Disaster_Rescue_Operations.pdf",
+                "page": 1,
+                "left": -14,
+                "top": 72,
+                "zoom": 1.0584321763381608
+              },
+              "icon": "lucide-file-text",
+              "title": "Architecture_for_Drone_Assisted_Emergency_Ad-hoc_Network_for_Disaster_Rescue_Operations"
+            }
+          },
+          {
+            "id": "42abb4f950d60ef6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/Drone/Drone RRL Summary.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Drone RRL Summary"
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -282,7 +273,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "uav-ass",
+                "query": "GPs",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -420,52 +411,52 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "4de6194b6eb4c971",
+  "active": "7a0b45cae9d9a08e",
   "lastOpenFiles": [
-    "RRL/Summary.base",
-    "RRL/RRL Summary/Untitled 5.md",
-    "RRL/__Sources/Multi-UAV_Cooperative_Task_Offloading_and_Resource_Allocation_in_5G_Advanced_and_Beyond.pdf",
-    "RRL/__Sources/Unconfirmed 953234.crdownload",
-    "RRL/__Sources/Efficient_Communication_in_UAV_Swarm_Network_Using_ESP-32_Wi-Fi_Mesh.pdf",
-    "RRL/__Sources/Unconfirmed 501271.crdownload",
-    "RRL/__Sources/Towards_Secure_Wireless_Mesh_Networks_for_UAV_Swarm_Connectivity_Current_Threats_Research_and_Opportunities.pdf",
-    "RRL/RRL Summary/Bhatia 2022.md",
-    "RRL/__Sources/ROSNet_A_WMN_based_Framework_using_UAVs_and_Ground_Nodes_for_Post-Disaster_Management.pdf",
-    "RRL/RRL Summary/Roy, 2021.md",
-    "RRL/RRL Summary/Roy 2026.md",
-    "RRL/Summary of RRLs.md",
-    "RRL/RRL Summary/Untitled 4.md",
-    "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
-    "RRL/__Sources/Unconfirmed 219752.crdownload",
-    "RRL/__Sources/Design_strategies_of_unmanned_aerial_vehicle-aided_communication_for_disaster_recovery.pdf",
-    "RRL/RRL Summary/Untitled 3.md",
-    "RRL/RRL Summary/Untitled 2.md",
-    "RRL/RRL Summary/Untitled 1.md",
+    "RRL/__Sources/A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models.pdf",
     "RRL/RRL Summary/Untitled.md",
-    "RRL/Notes/FANET.md",
     "RRL/RRL Summary/Guillen Perez, 2016.md",
-    "RRL/RRL Summary/Erdelj 2017.md",
-    "RRL/RRL Summary/Arafat, 2019.md",
-    "RRL/RRL Summary/Abdullah 2026.md",
-    "RRL/RRL Summary/De Felice, 2014.md",
+    "RRL/__Sources/Architecture_for_Drone_Assisted_Emergency_Ad-hoc_Network_for_Disaster_Rescue_Operations.pdf",
+    "RRL/Summary.base",
+    "RRL/__Sources/NDIEM-A Networed Drone Information Exchange Model for Heterogenous UAV Interoperability and Communication.pdf",
+    "RRL/RRL Summary/Untitled 6.md",
+    "RRL/__Sources/Ad-hoc_networked_UAVs_as_Aerial_Mesh_Network_for_disaster_management_application_and_remote_sensing_An_approach.pdf",
+    "RRL/__Sources/Flying_ad_hoc_networks_FANET_test_bed_implementation.pdf",
+    "RRL/__Sources/Unconfirmed 892852.crdownload",
+    "RRL/Drone/Drone Algo Simulation.md",
+    "RRL/__Sources/A Comprehensive Review on UAV Control Systems From Linear to Intelligent Approaches.pdf",
+    "RRL/RRL Summary/Roy 2026.md",
+    "RRL/Drone/Drone RRL Summary.md",
+    "RRL/RRL Summary/Ganesh, 2021.md",
+    "RRL/__Sources/ROSNet_A_WMN_based_Framework_using_UAVs_and_Ground_Nodes_for_Post-Disaster_Management.pdf",
+    "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
     "RRL/Notes/UAV Comm Protocol.md",
-    "RRL/RRL Summary/Farithkhan, 2024.md",
-    "RRL/RRL Summary/Esrafilian, 2020.md",
+    "RRL/Notes/FANET.md",
     "RRL/Notes/System Architecture.md",
-    "RRL/Notes/Algorithms.md",
-    "RRL/RRL Summary/Pan, 2022.md",
-    "RRL/RRL Summary/Rabahi, 2023.md",
-    "RRL/RRL Summary/Rotta 2024.md",
+    "RRL/RRL Summary/De Felice, 2014.md",
+    "RRL/RRL Summary/Abdullah 2026.md",
+    "RRL/RRL Summary/Trotta, 2020.md",
+    "RRL/RRL Summary/Younas 2026.md",
+    "RRL/RRL Summary/Tham, 2023.md",
+    "RRL/RRL Summary/Shah, D., 2024.md",
+    "RRL/RRL Summary/Shah, A., 2023.md",
+    "RRL/RRL Summary/Shah, A, 2025.md",
     "RRL/RRL Summary/Saif, 2020.md",
+    "RRL/RRL Summary/Roy, 2021.md",
+    "RRL/RRL Summary/Rotta 2024.md",
+    "RRL/RRL Summary/Rabahi, 2023.md",
+    "RRL/RRL Summary/Pan, 2022.md",
+    "RRL/RRL Summary/Mesako, 2025.md",
+    "RRL/RRL Summary/Farithkhan, 2024.md",
+    "Pasted image 20261202200536.png",
+    "Pasted image 20261202165414.png",
+    "Pasted image 20261202165044.png",
     "Pasted image 20261201134954.png",
     "Pasted image 20261201111847.png",
     "Pasted image 20261201035659.png",
     "RRL/__Sources/Images/Pasted image 20261127111706.png",
     "RRL/__Sources/Images/Pasted image 20261126114222.png",
     "RRL/__Sources/Images/Pasted image 20261126113954.png",
-    "RRL/__Sources/Images/Pasted image 20261126114538.png",
-    "RRL/__Sources/Images/Pasted image 20261120135127.png",
-    "RRL/__Sources/Images/Pasted image 20261124024113.png",
-    "RRL/__Sources/Images/Pasted image 20261125184428.png"
+    "RRL/__Sources/Images/Pasted image 20261126114538.png"
   ]
 }

@@ -35,7 +35,7 @@ Title: "[[Towards_Enhancement_of_Network_Communication_Architectures_and_Routing
 
 ## Multi-group UAV Ad-hoc, Multi-layer UAV Ad-hoc
 * Similar to the ad hoc network, contains single point of failures known as the backbone/ gateway drone
-
+x`
 
 # Proposal
 *  A topology where backbone drones are assigned to different units of drone, mitigating the 'single' point of failure that causes network downtime
