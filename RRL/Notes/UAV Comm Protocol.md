@@ -27,9 +27,6 @@ Mobility models in ad hoc networks describe ==how mobile nodes change their loca
 
 
 
-### [[FANET]]
-> ([[Wireless Ad Hoc Network of MANET_ VANET_ FANET and SANET A Review.pdf#page=3&selection=67,0,119,14&color=yellow|p.3]])
-> ==FANET is a special class of MANET that resembles VANET [39].== In other words, there is also the commonality of mobility in FANET, as it is in MANET and VANET [40]. FANET is a type of network that consists of mobile agents called ==micro aerial vehicles (MAVs) [41]==. These flying agents make up a group of small MAVs connected on an ad hoc basis to communicate for the required purposes. ==The existence of these flying agents typically results in the frequent changes of FANET’s network topology [42].== Figure 3 depicts a FANET architecture.
 
 
 
