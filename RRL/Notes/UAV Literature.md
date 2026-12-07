@@ -69,6 +69,9 @@ MANET mobility - street random and Manhattan model
 
 ## Multi-UAV Network
 
+
+ 
+
 > ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=3&annotation=922R|p.1125]])
 > In most multi-UAV systems, the communication network, proving communication among UAVs and between the UAVs and the ground nodes, becomes an important constituent. ==These UAVs can be configured to provide services co-operatively and extend the network coverage by acting as relays.== 
 
@@ -123,7 +126,7 @@ fast moving drones - military
 ### **Self-organization in Mesh Networks**
 * Self-forming and reorganization 
 
-1. Neighbor discovery pricess 
+1. Neighbor discovery process 
 2. Establishment of connectivity between nodes during self-organization through local connectivity and path establishment
 3. Service recovery management - network disruption avoidance and recovery from local failures 
 	1. Energy management - load balancing of data forwarding and reducing energy consumption
@@ -171,7 +174,7 @@ Issues with:
 2. Loop freedom 
 3. Energy conservation 
 4. and use of resources 
-# Routing Protocols 
+## Routing Protocols 
 1. Proactive - table-based 
 2. Reactive - on-demand
 	1. Scalability and bandwidth issues 
@@ -226,5 +229,65 @@ Issues with:
 	* decentralization of the knowledge about the best route, no single node has all the data 
 	* [[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=10&annotation=1003R|A network of collective intelligence is created. This approach has shown in practice that it is reliable and loop-free [39].]]
 	* [[https://www.open-mesh.org/projects/|batman-adv]] source link was claimed to be better than BATMAN. 
-		* 
-	
+
+
+### Reactive Routing Protocol 
+ * solves the overhead/bandwidth problem from proactive 
+ * but it introduces latency due to the routing complexity/ its sped in finding routes 
+#### Source Routing 
+* Contains the source and destination addresses so immediate nodes can process immediately 
+#### Hop-by-hop routing
+* Only contains the destination and next-hop addresses 
+* Might implement beacon messages to learn about its surrounding neighbors 
+* Suitable for dynamically changing environment 
+
+
+
+1. Dynamic Source Routing (DSR)
+	* self-organizing and self-healing ad hoc routing for MANETs 
+	* Has 'route discovery' and 'route maintenance' mechanisms for routing
+	*  guarantees loop-free routing that may be used for load balancing
+	* **unsustainable for large and fluid networks**
+2. Ad hoc On-Demand Distance Vector (AODV)
+	* similar to DSR but only passes destination address 
+	* for dynamic environments that overcomes overhead due to frequency topology change with the use of limited duplicate flooding and clustering
+
+### Hybrid Routing Protocols
+ the use reactive and proactive routing protocols that resolves latency as well as overhead/bandwidth utilization
+ * inter-zone : reactive
+ * intra-zone : proactive 
+
+1. Zone Routing Protocol - zone is a predefined set of nodes
+	* > ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=11&annotation=1036R|p.1133]])
+> However, the cost of ZRP is increasing com- plexity, and in the cases where ZRP performs only slightly better than the pure protocol components, one can specu- late whether the cost of added complexity outweighs the performance improvement
+2. Temporarily Ordered Routing Algorithm (TORA)
+	* utilizes link-reversal algorithm that builds a loop-free, multipath route to forward packets to a destination ---- may initiate routes that are invalid temporarily
+	* the longer routes are often used to reduce network overhead
+
+
+ 3. Geographic 2D or 3D
+	 - greedy forwarding in geographic routing forwards data to a node closest to the destination based on the local information
+	 - may get stuck to the local minima (the locally-known next destination) which are answered by
+	 1. Greedy-Hull-Greedy 
+	 2. Greedy-Random-Greedy 
+	 3. Multihop Delaunay triangulation - > ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1045R|pg.1134]])
+> 	 simulation results that show that MDT provides better routing stretch compared to a number of 2-dimensional and 3-dimensional protocols. They also show its suitability for dynamic topologies with changes in the number of nodes and links.
+
+
+## Routing in Delay and Disruption-Prone Networks 
+
+> ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1048R|p.1134]])
+> , it is now concerned with interconnecting highly heterogeneous networks together.
+
+Delay/disruption-tolerant Networks 
+> ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1051R|p.1134]])
+> when disaster strikes, and normal communication breaks down, lack of information flow could cause delay in rescue and recovery operations. In ==such situations a UAV network with delay tolerant features is considered to be one of the most effective communication methods [49]==
+
+> ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1059R|p.1134]])
+> ==The traditional routing protocols such AODV and OLSR also do not work properly during disruptions==
+
+
+> ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1062R|p.1134]])
+> . While traditional solutions do not guarantee connectivity, the protocol used in UAV networks <mark style="background:#ff4d4f">==should in some way allow buffering and forwarding of packets.==</mark>
+
+

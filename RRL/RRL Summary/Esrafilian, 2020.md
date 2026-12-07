@@ -1,7 +1,7 @@
 ---
 Title: "[[Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf]]"
 Year: "2020"
-Author/s: Esrafilian,
+Author/s: Esrafilian, Gangula, and Gesbert
 Bibtex: "@INPROCEEDINGS{9162753,\r
 
   \  author={Esrafilian, Omid and Gangula, Rajeev and Gesbert, David},\r
@@ -30,5 +30,8 @@ tags:
   - DIY
   - Algorithm
 ---
+
+Proposed a UAV placement algorithm through 3D location optimization together with a prototype of mesh networks with OLSRD protocol stack for routing. 
+Micr 
 [[Algorithms]]
 Involves clustering

@@ -7,3 +7,4 @@ Category: Drone Prototype
 Publication:
 tags:
 ---
+Aerial mesh network and remote sensing approach for disaster management application with long-range capabilities btu a local start network topology. 

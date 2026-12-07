@@ -10,7 +10,7 @@ tags:
   - Problems
   - Literature
 ---
-## Motivation 
+x## Motivation 
 ([[Help_from_the_Sky_Leveraging_UAVs_for_Disaster_Management.pdf#page=1&annotation=227R|p.1]])
 > <mark style="background:#fff88f">leveraging the latest advances in wireless sensor network (WSN) technology and unmanned aerial vehicles (UAVs)</mark> to enhance the ability of network-assisted disaster prediction
 

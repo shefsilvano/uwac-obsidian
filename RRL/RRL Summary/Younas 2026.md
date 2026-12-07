@@ -2,7 +2,7 @@
 Summary: Established an XML-based  structure/architecture for various operations of multi-UAV to operate/sync, allowing interoperability.
 Author/s: Younas, Ruiz, Lee,  Iqbal, Ahn
 Title: "[[NDIEM-A Networed Drone Information Exchange Model for Heterogenous UAV Interoperability and Communication.pdf]]"
-Year:
+Year: "2026"
 Category: Drone Prototype
 Publication:
 Bibtex: |-
