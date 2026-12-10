@@ -6,7 +6,7 @@
       {
         "id": "d6facbc1fecee6e6",
         "type": "tabs",
-        "dimension": 33.79694019471488,
+        "dimension": 13.898540653231413,
         "children": [
           {
             "id": "746577ee37a64a2e",
@@ -23,17 +23,17 @@
             }
           },
           {
-            "id": "a58a4b527d48876f",
+            "id": "030043feaf8a5bd4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/Notes/FANET.md",
+                "file": "RRL/RRL Summary/Erdelj 2017.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FANET"
+              "title": "Erdelj 2017"
             }
           },
           {
@@ -42,16 +42,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/Notes/UAV Literature.md",
+                "file": "RRL/Notes/New Sources.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "UAV Literature"
+              "title": "New Sources"
             }
           },
           {
-            "id": "3f1ace111290f744",
+            "id": "c83048eeb2d2a65c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Roy 2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Roy 2026"
+            }
+          },
+          {
+            "id": "16c006d4e6918f8a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -65,12 +79,54 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
+      },
+      {
+        "id": "860acedfd5662e1c",
+        "type": "tabs",
+        "dimension": 44.75330090340514,
+        "children": [
+          {
+            "id": "2694b2b0e7ebf1c5",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "RRL/__Sources/WiFi_networks_on_drones.pdf",
+                "page": 1,
+                "zoom": 1
+              },
+              "icon": "lucide-file-text",
+              "title": "WiFi_networks_on_drones"
+            }
+          }
+        ]
+      },
+      {
+        "id": "c7ac34e6f97478e1",
+        "type": "tabs",
+        "dimension": 27.449617790132034,
+        "children": [
+          {
+            "id": "c335dd96ea82b537",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Guillen Perez, 2016.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guillen Perez, 2016"
+            }
+          }
+        ]
       },
       {
         "id": "44dcbd6559d02da3",
         "type": "tabs",
-        "dimension": 66.20305980528511,
+        "dimension": 13.898540653231413,
         "children": [
           {
             "id": "f83e2edaae28f0fb",
@@ -92,22 +148,19 @@
             "id": "66eb9a882b180ff3",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "RRL/__Sources/A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models.pdf",
-                "page": 5,
-                "left": -15,
-                "top": 583,
-                "zoom": 1.1376262626262625
+                "file": "RRL/RRL Summary/Roy 2026.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models"
+              "icon": "lucide-file",
+              "title": "Roy 2026"
             }
           },
           {
             "id": "7ce7132b206d7760",
             "type": "leaf",
-            "dimension": 25,
             "state": {
               "type": "pdf",
               "state": {
@@ -124,7 +177,6 @@
           {
             "id": "105f595c515927d0",
             "type": "leaf",
-            "dimension": 20,
             "state": {
               "type": "markdown",
               "state": {
@@ -171,7 +223,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "antenna",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -195,7 +247,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -308,43 +361,43 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "66eb9a882b180ff3",
+  "active": "2694b2b0e7ebf1c5",
   "lastOpenFiles": [
-    "RRL/Notes/FANET.md",
-    "RRL/__Sources/A_Study_on_the_Flying_Ad-hoc_Networks_Related_Challenges_Routing_Protocols_and_Mobility_Models.pdf",
-    "RRL/Notes/UAV Literature.md",
-    "RRL/__Sources/Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf",
-    "RRL/RRL Summary/Esrafilian, 2020.md",
-    "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
-    "RRL/__Sources/Ad-hoc_networked_UAVs_as_Aerial_Mesh_Network_for_disaster_management_application_and_remote_sensing_An_approach.pdf",
-    "RRL/__Sources/WiFi_networks_on_drones.pdf",
-    "RRL/RRL Summary/Shah, A, 2025.md",
+    "RRL/RRL Summary/Guillen Perez, 2016.md",
     "RRL/RRL Summary/Roy 2026.md",
-    "RRL/__Sources/Self-organizing_aerial_mesh_networks_for_emergency_communication.pdf",
+    "RRL/__Sources/WiFi_networks_on_drones.pdf",
+    "RRL/Drone/Drone RRL Summary.md",
+    "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
+    "RRL/Notes/New Sources.md",
+    "RRL/__Sources/RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity.pdf",
+    "RRL/__Sources/Unconfirmed 66981.crdownload",
+    "RRL/__Sources/Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures.pdf",
+    "RRL/__Sources/Unconfirmed 129895.crdownload",
+    "RRL/__Sources/Comparative_Performance_Analysis_of_Olsr_Batman-Adv_and_Babel_in_Uav_Mesh_Networks.pdf",
+    "RRL/__Sources/Unconfirmed 547881.crdownload",
+    "RRL/Summary.base",
+    "RRL/__Sources/Performance_evaluation_testbed_for_emerging_relaying_and_coding_algorithms_in_Flying_Ad_Hoc_Networks.pdf",
+    "RRL/Notes/UAV Comm Protocol.md",
+    "RRL/RRL Summary/Abdullah 2026.md",
+    "RRL/Notes/UAV Literature.md",
+    "RRL/Notes/FANET.md",
+    "RRL/RRL Summary/Bhatia 2022.md",
+    "RRL/RRL Summary/Roy, 2021.md",
+    "RRL/RRL Summary/Erdelj 2017.md",
+    "RRL/RRL Summary/Esrafilian, 2020.md",
+    "RRL/RRL Summary/Shah, A, 2025.md",
     "RRL/RRL Summary/De Felice, 2014.md",
     "RRL/RRL Summary/Rotta 2024.md",
     "RRL/RRL Summary/Dey et al..md",
-    "RRL/Summary.base",
-    "RRL/RRL Summary/Guillen Perez, 2016.md",
     "RRL/RRL Summary/Mesako, 2025.md",
-    "RRL/__Sources/Flying_ad_hoc_networks_FANET_test_bed_implementation.pdf",
-    "RRL/__Sources/ROSNet_A_WMN_based_Framework_using_UAVs_and_Ground_Nodes_for_Post-Disaster_Management.pdf",
-    "RRL/__Sources/NDIEM-A Networed Drone Information Exchange Model for Heterogenous UAV Interoperability and Communication.pdf",
     "RRL/RRL Summary/Gupta, 2016.md",
     "RRL/RRL Summary/Untitled 6.md",
     "RRL/RRL Summary/Untitled 1.md",
     "RRL/RRL Summary/Untitled 5.md",
-    "RRL/Drone/Drone RRL Summary.md",
     "RRL/RRL Summary/Untitled 4.md",
-    "RRL/RRL Summary/Bhatia 2022.md",
-    "RRL/RRL Summary/Erdelj 2017.md",
-    "RRL/RRL Summary/Abdullah 2026.md",
     "RRL/Summary of RRLs.md",
-    "RRL/Notes/UAV Comm Protocol.md",
     "RRL/RRL Summary/Trotta, 2020.md",
     "RRL/RRL Summary/Younas 2026.md",
-    "RRL/RRL Summary/Arafat, 2019.md",
-    "Templates/Reviewed Works Synthesis.md",
     "RRL/__Sources/Images/Pasted image 20261201111847.png",
     "RRL/__Sources/Images/Pasted image 20261201035659.png",
     "RRL/__Sources/Images/Pasted image 20261202200536.png",

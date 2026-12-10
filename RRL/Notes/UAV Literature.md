@@ -288,6 +288,6 @@ Delay/disruption-tolerant Networks
 
 
 > ([[Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf#page=12&annotation=1062R|p.1134]])
-> . While traditional solutions do not guarantee connectivity, the protocol used in UAV networks <mark style="background:#ff4d4f">==should in some way allow buffering and forwarding of packets.==</mark>
+> . While traditional solutions do not guarantee connectivity, the protocol used in UAV networks <mark style="background:#ff4d4f">should in some way allow buffering and forwarding of packets.</mark>
 
 
