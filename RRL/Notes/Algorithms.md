@@ -5,7 +5,7 @@
 > ==scientists are drawn to develop high-performance, general-purpose alternatives that draw inspiration from natural occurrences.== Particle Swarm Optimization (PSO) and Cuckoo Search Algorithm (CUCO) are widely employed in optimization issues [20–24]
 
 - Particle Swarm Optimization 
-- Swarm-intelligence-based clustering
+- Swarm-intelligence-based [[Clustering]]
 - Swarm-intelligence-based localization 
 
 

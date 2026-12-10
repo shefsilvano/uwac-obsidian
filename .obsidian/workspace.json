@@ -6,38 +6,23 @@
       {
         "id": "d6facbc1fecee6e6",
         "type": "tabs",
-        "dimension": 13.898540653231413,
+        "dimension": 13.89854065323141,
         "children": [
           {
-            "id": "746577ee37a64a2e",
+            "id": "2694b2b0e7ebf1c5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "RRL/RRL Summary/Dey et al..md",
-                "mode": "source",
-                "source": false
+                "file": "RRL/Summary.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "Dey et al."
+              "icon": "lucide-table",
+              "title": "Summary"
             }
           },
           {
-            "id": "030043feaf8a5bd4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Erdelj 2017.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Erdelj 2017"
-            }
-          },
-          {
-            "id": "8ecda507cbaad95e",
+            "id": "074554cfbcce8541",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -49,147 +34,83 @@
               "icon": "lucide-file",
               "title": "New Sources"
             }
-          },
-          {
-            "id": "c83048eeb2d2a65c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Roy 2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Roy 2026"
-            }
-          },
-          {
-            "id": "16c006d4e6918f8a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/Notes/FANET.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "FANET"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
-        "id": "860acedfd5662e1c",
+        "id": "bb328487ca5feebc",
         "type": "tabs",
-        "dimension": 44.75330090340514,
+        "dimension": 40.514246004169564,
         "children": [
           {
-            "id": "2694b2b0e7ebf1c5",
+            "id": "224a07db523c20a2",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "RRL/__Sources/WiFi_networks_on_drones.pdf",
-                "page": 1,
+                "file": "RRL/__Sources/Ad-Hoc_Network_for_Unmanned_Mobile_Vehicles_Implementation_and_Experiments.pdf",
+                "page": 8,
+                "left": -4,
+                "top": 47,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
-              "title": "WiFi_networks_on_drones"
+              "title": "Ad-Hoc_Network_for_Unmanned_Mobile_Vehicles_Implementation_and_Experiments"
             }
-          }
-        ]
-      },
-      {
-        "id": "c7ac34e6f97478e1",
-        "type": "tabs",
-        "dimension": 27.449617790132034,
-        "children": [
+          },
           {
-            "id": "c335dd96ea82b537",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Guillen Perez, 2016.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Guillen Perez, 2016"
-            }
-          }
-        ]
-      },
-      {
-        "id": "44dcbd6559d02da3",
-        "type": "tabs",
-        "dimension": 13.898540653231413,
-        "children": [
-          {
-            "id": "f83e2edaae28f0fb",
+            "id": "66d9e9ffbb776d28",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "RRL/__Sources/Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf",
-                "page": 13,
-                "left": -4,
-                "top": 587,
-                "zoom": 1.45
+                "file": "RRL/__Sources/Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures.pdf",
+                "page": 7,
+                "left": 139,
+                "top": 284,
+                "zoom": 1.03
               },
               "icon": "lucide-file-text",
-              "title": "Survey_of_Important_Issues_in_UAV_Communication_Networks"
-            }
-          },
-          {
-            "id": "66eb9a882b180ff3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Roy 2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Roy 2026"
-            }
-          },
-          {
-            "id": "7ce7132b206d7760",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
-                "page": 4,
-                "left": -14,
-                "top": 299,
-                "zoom": 1.107843137254902
-              },
-              "icon": "lucide-file-text",
-              "title": "Autonomous_UAV-aided_Mesh_Wireless_Networks"
-            }
-          },
-          {
-            "id": "105f595c515927d0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RRL/RRL Summary/Shah, A, 2025.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Shah, A, 2025"
+              "title": "Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures"
             }
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "427e1f313cc81c22",
+        "type": "tabs",
+        "dimension": 45.58721334259903,
+        "children": [
+          {
+            "id": "8ecda507cbaad95e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/Notes/UAV Literature.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "UAV Literature"
+            }
+          },
+          {
+            "id": "eac46e837a8f3cb0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Trotta, 2020.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Trotta, 2020"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -223,7 +144,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "antenna",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -247,8 +168,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -361,43 +281,44 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "2694b2b0e7ebf1c5",
+  "active": "66d9e9ffbb776d28",
   "lastOpenFiles": [
-    "RRL/RRL Summary/Guillen Perez, 2016.md",
-    "RRL/RRL Summary/Roy 2026.md",
-    "RRL/__Sources/WiFi_networks_on_drones.pdf",
-    "RRL/Drone/Drone RRL Summary.md",
-    "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
-    "RRL/Notes/New Sources.md",
-    "RRL/__Sources/RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity.pdf",
-    "RRL/__Sources/Unconfirmed 66981.crdownload",
+    "RRL/RRL Summary/Wang 2026.md",
     "RRL/__Sources/Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures.pdf",
-    "RRL/__Sources/Unconfirmed 129895.crdownload",
-    "RRL/__Sources/Comparative_Performance_Analysis_of_Olsr_Batman-Adv_and_Babel_in_Uav_Mesh_Networks.pdf",
-    "RRL/__Sources/Unconfirmed 547881.crdownload",
-    "RRL/Summary.base",
-    "RRL/__Sources/Performance_evaluation_testbed_for_emerging_relaying_and_coding_algorithms_in_Flying_Ad_Hoc_Networks.pdf",
-    "RRL/Notes/UAV Comm Protocol.md",
-    "RRL/RRL Summary/Abdullah 2026.md",
     "RRL/Notes/UAV Literature.md",
-    "RRL/Notes/FANET.md",
-    "RRL/RRL Summary/Bhatia 2022.md",
-    "RRL/RRL Summary/Roy, 2021.md",
-    "RRL/RRL Summary/Erdelj 2017.md",
-    "RRL/RRL Summary/Esrafilian, 2020.md",
-    "RRL/RRL Summary/Shah, A, 2025.md",
-    "RRL/RRL Summary/De Felice, 2014.md",
-    "RRL/RRL Summary/Rotta 2024.md",
-    "RRL/RRL Summary/Dey et al..md",
+    "RRL/RRL Summary/Trotta, 2020.md",
     "RRL/RRL Summary/Mesako, 2025.md",
-    "RRL/RRL Summary/Gupta, 2016.md",
+    "RRL/Notes/System Architecture.md",
+    "RRL/Notes/Algorithms.md",
+    "RRL/RRL Summary/Roy 2026.md",
+    "RRL/RRL Summary/Son 2026.md",
+    "RRL/RRL Summary/Arafat, 2019.md",
+    "RRL/Notes/Algorithms/Clustering.md",
+    "RRL/Notes/FANET.md",
+    "RRL/Summary.base",
+    "RRL/RRL Summary/Kaysina 2018.md",
+    "RRL/__Sources/Performance_evaluation_testbed_for_emerging_relaying_and_coding_algorithms_in_Flying_Ad_Hoc_Networks.pdf",
+    "RRL/Notes/New Sources.md",
+    "RRL/RRL Summary/Younas 2026.md",
+    "RRL/RRL Summary/Verde, 2025.md",
+    "RRL/__Sources/Ad-Hoc_Network_for_Unmanned_Mobile_Vehicles_Implementation_and_Experiments.pdf",
+    "Pasted image 20261210153334.png",
+    "RRL/__Sources/NDIEM-A Networed Drone Information Exchange Model for Heterogenous UAV Interoperability and Communication.pdf",
     "RRL/RRL Summary/Untitled 6.md",
-    "RRL/RRL Summary/Untitled 1.md",
+    "RRL/RRL Summary/Erdelj 2017.md",
+    "RRL/Notes/UAV Comm Protocol.md",
+    "RRL/RRL Summary/Untitled 3.md",
+    "RRL/Summary of RRLs.md",
+    "RRL/RRL Summary/Untitled.md",
     "RRL/RRL Summary/Untitled 5.md",
     "RRL/RRL Summary/Untitled 4.md",
-    "RRL/Summary of RRLs.md",
-    "RRL/RRL Summary/Trotta, 2020.md",
-    "RRL/RRL Summary/Younas 2026.md",
+    "RRL/RRL Summary/Untitled 2.md",
+    "RRL/__Sources/Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf",
+    "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
+    "RRL/RRL Summary/Shah, A, 2025.md",
+    "RRL/__Sources/WiFi_networks_on_drones.pdf",
+    "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
+    "RRL/__Sources/RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity.pdf",
     "RRL/__Sources/Images/Pasted image 20261201111847.png",
     "RRL/__Sources/Images/Pasted image 20261201035659.png",
     "RRL/__Sources/Images/Pasted image 20261202200536.png",
@@ -406,7 +327,6 @@
     "RRL/__Sources/Images/Pasted image 20261201134954.png",
     "RRL/__Sources/Images/Pasted image 20261127111706.png",
     "RRL/__Sources/Images/Pasted image 20261126114222.png",
-    "RRL/__Sources/Images/Pasted image 20261126113954.png",
-    "RRL/__Sources/Images/Pasted image 20261126114538.png"
+    "RRL/__Sources/Images/Pasted image 20261126113954.png"
   ]
 }
