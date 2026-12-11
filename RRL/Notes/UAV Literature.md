@@ -254,7 +254,7 @@ Issues with:
 
 ### Hybrid Routing Protocols
  the use reactive and proactive routing protocols that resolves latency as well as overhead/bandwidth utilization
- * inter-zone : reactive
+ * inter-zone : reactive 
  * intra-zone : proactive 
 
 1. Zone Routing Protocol - zone is a predefined set of nodes

@@ -1,6 +1,6 @@
 ---
 Summary:
-Author/s:
+Author/s: Bekmezci, Ilker, Erkalkan
 Title: "[[Flying_ad_hoc_networks_FANET_test_bed_implementation.pdf]]"
 Year: "2015"
 Category: Drone Prototype
@@ -27,3 +27,4 @@ Bibtex: "@INPROCEEDINGS{7208426,\r
 
   \  doi={10.1109/RAST.2015.7208426}}"
 ---
+(not really reliable enough)

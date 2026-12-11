@@ -44,13 +44,3 @@
   keywords={Autonomous aerial vehicles;5G mobile communication;Relays;Planing;Drones;Joining processes;Printing;Radio access networks;Information rates;Throughput},
   doi={10.1109/ICC59461.2026.11586860}}.
 
-@INPROCEEDINGS{11007820,
-  author={Diniz, Beatriz Aparecida and Ferrã, Isadora Garcia and Silva, Leandro Marcos da and Branco, Kalinka Castelo},
-  booktitle={2025 International Conference on Unmanned Aircraft Systems (ICUAS)}, 
-  title={Comparative Performance Analysis of Olsr, Batman-Adv, and Babel in Uav Mesh Networks}, 
-  year={2025},
-  volume={},
-  number={},
-  pages={496-503},
-  keywords={Hands;Mesh networks;Network topology;Random access memory;Routing;Routing protocols;Stability analysis;Topology;Standards;Thermal stability},
-  doi={10.1109/ICUAS65942.2025.11007820}}

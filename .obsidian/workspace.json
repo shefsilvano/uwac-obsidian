@@ -6,10 +6,52 @@
       {
         "id": "d6facbc1fecee6e6",
         "type": "tabs",
-        "dimension": 13.89854065323141,
+        "dimension": 51.250762660158635,
         "children": [
           {
-            "id": "2694b2b0e7ebf1c5",
+            "id": "074554cfbcce8541",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/Notes/UAV Literature.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "UAV Literature"
+            }
+          },
+          {
+            "id": "e98cc6f71c16903b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Erdelj 2017.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Erdelj 2017"
+            }
+          },
+          {
+            "id": "1f157e478dc4c65c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRL/RRL Summary/Abdullah 2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Abdullah 2026"
+            }
+          },
+          {
+            "id": "31d50c5d709f504c",
             "type": "leaf",
             "state": {
               "type": "bases",
@@ -22,25 +64,26 @@
             }
           },
           {
-            "id": "074554cfbcce8541",
+            "id": "163489685952c28e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/Notes/New Sources.md",
+                "file": "RRL/RRL Summary/Ganesh, 2021.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "New Sources"
+              "title": "Ganesh, 2021"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "bb328487ca5feebc",
         "type": "tabs",
-        "dimension": 40.514246004169564,
+        "dimension": 48.749237339841365,
         "children": [
           {
             "id": "224a07db523c20a2",
@@ -65,52 +108,103 @@
               "type": "pdf",
               "state": {
                 "file": "RRL/__Sources/Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures.pdf",
-                "page": 7,
-                "left": 139,
-                "top": 284,
-                "zoom": 1.03
+                "page": 13,
+                "left": -33,
+                "top": 744,
+                "zoom": 0.518939393939394
               },
               "icon": "lucide-file-text",
               "title": "Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures"
             }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "427e1f313cc81c22",
-        "type": "tabs",
-        "dimension": 45.58721334259903,
-        "children": [
+          },
           {
-            "id": "8ecda507cbaad95e",
+            "id": "1987bb738c2b5b24",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "RRL/Notes/UAV Literature.md",
-                "mode": "source",
-                "source": false
+                "file": "RRL/__Sources/RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity.pdf",
+                "page": 4,
+                "left": 36,
+                "top": 577,
+                "zoom": 1.5
               },
-              "icon": "lucide-file",
-              "title": "UAV Literature"
+              "icon": "lucide-file-text",
+              "title": "RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity"
             }
           },
           {
-            "id": "eac46e837a8f3cb0",
+            "id": "a432509aa462383f",
             "type": "leaf",
+            "dimension": 20,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RRL/RRL Summary/Trotta, 2020.md",
+                "file": "Ideas/Literature and Works.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Trotta, 2020"
+              "title": "Literature and Works"
+            }
+          },
+          {
+            "id": "0f14e16c5ed86810",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "7e6639d5d85706d7",
+            "type": "leaf",
+            "dimension": 14.285714285714286,
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "RRL/__Sources/Flying_ad_hoc_networks_FANET_test_bed_implementation.pdf",
+                "page": 1,
+                "left": -17,
+                "top": 846,
+                "zoom": 1.0231511037935552
+              },
+              "icon": "lucide-file-text",
+              "title": "Flying_ad_hoc_networks_FANET_test_bed_implementation"
+            }
+          },
+          {
+            "id": "37ce054940826d7e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ideas/Problem Setting and Scope.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Problem Setting and Scope"
+            }
+          },
+          {
+            "id": "469cd43f5037df60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ideas/Literature and Works.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Literature and Works"
             }
           }
-        ]
+        ],
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -281,44 +375,44 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "66d9e9ffbb776d28",
+  "active": "163489685952c28e",
   "lastOpenFiles": [
-    "RRL/RRL Summary/Wang 2026.md",
-    "RRL/__Sources/Quick_Gateway_Switching_for_Reliable_Data_Collection_in_Multi-Gateway_UAV_Networks_With_Gateway_Failures.pdf",
-    "RRL/Notes/UAV Literature.md",
-    "RRL/RRL Summary/Trotta, 2020.md",
-    "RRL/RRL Summary/Mesako, 2025.md",
-    "RRL/Notes/System Architecture.md",
-    "RRL/Notes/Algorithms.md",
-    "RRL/RRL Summary/Roy 2026.md",
-    "RRL/RRL Summary/Son 2026.md",
-    "RRL/RRL Summary/Arafat, 2019.md",
-    "RRL/Notes/Algorithms/Clustering.md",
-    "RRL/Notes/FANET.md",
     "RRL/Summary.base",
-    "RRL/RRL Summary/Kaysina 2018.md",
-    "RRL/__Sources/Performance_evaluation_testbed_for_emerging_relaying_and_coding_algorithms_in_Flying_Ad_Hoc_Networks.pdf",
-    "RRL/Notes/New Sources.md",
-    "RRL/RRL Summary/Younas 2026.md",
-    "RRL/RRL Summary/Verde, 2025.md",
-    "RRL/__Sources/Ad-Hoc_Network_for_Unmanned_Mobile_Vehicles_Implementation_and_Experiments.pdf",
-    "Pasted image 20261210153334.png",
-    "RRL/__Sources/NDIEM-A Networed Drone Information Exchange Model for Heterogenous UAV Interoperability and Communication.pdf",
-    "RRL/RRL Summary/Untitled 6.md",
+    "RRL/RRL Summary/Ganesh, 2021.md",
+    "RRL/__Sources/Architecture_for_Drone_Assisted_Emergency_Ad-hoc_Network_for_Disaster_Rescue_Operations.pdf",
+    "Ideas/Literature and Works.md",
+    "RRL/RRL Summary/Abdullah 2026.md",
     "RRL/RRL Summary/Erdelj 2017.md",
-    "RRL/Notes/UAV Comm Protocol.md",
-    "RRL/RRL Summary/Untitled 3.md",
-    "RRL/Summary of RRLs.md",
-    "RRL/RRL Summary/Untitled.md",
-    "RRL/RRL Summary/Untitled 5.md",
-    "RRL/RRL Summary/Untitled 4.md",
-    "RRL/RRL Summary/Untitled 2.md",
-    "RRL/__Sources/Survey_of_Important_Issues_in_UAV_Communication_Networks.pdf",
-    "RRL/__Sources/Autonomous_UAV-aided_Mesh_Wireless_Networks.pdf",
-    "RRL/RRL Summary/Shah, A, 2025.md",
-    "RRL/__Sources/WiFi_networks_on_drones.pdf",
-    "RRL/__Sources/UNet_A_Generic_and_Reliable_Multi-UAV_Communication_and_Networking_System_Architecture_for_Heterogeneous_Applications.pdf",
+    "RRL/Notes/UAV Literature.md",
+    "Ideas/Problem Setting and Scope.md",
+    "RRL/RRL Summary/Arafat, 2019.md",
+    "RRL/RRL Summary/Mather 2026.md",
+    "RRL/RRL Summary/De Felice, 2014.md",
+    "RRL/RRL Summary/Choi & Kim, 2026.md",
+    "RRL/RRL Summary/Bekmezci 2015.md",
+    "RRL/RRL Summary/Bhatia 2022.md",
+    "RRL/RRL Summary/Atalay 2026.md",
+    "RRL/Notes/System Architecture.md",
+    "RRL/__Sources/Flying_ad_hoc_networks_FANET_test_bed_implementation.pdf",
     "RRL/__Sources/RAIDER_A_Lightweight_UAV-Based_Relay_Mesh_and_Edge_VNF_Framework_for_Tactical_Connectivity.pdf",
+    "RRL/__Sources/A Comprehensive Review on UAV Control Systems From Linear to Intelligent Approaches.pdf",
+    "RRL/__Sources/Towards_Secure_Wireless_Mesh_Networks_for_UAV_Swarm_Connectivity_Current_Threats_Research_and_Opportunities.pdf",
+    "RRL/Notes/FANET.md",
+    "RRL/Drone/Drone Algo Simulation.md",
+    "RRL/__Sources/Field_Trial_of_Drones_with_an_Aerial_Wireless_Mesh_Network_Control_System.pdf",
+    "RRL/__Sources/Impact_of_Survivor_Mobility_on_UAV_Swarm_Effectiveness_in_Search_and_Rescue.pdf",
+    "RRL/__Sources/Unconfirmed 598935.crdownload",
+    "RRL/RRL Summary/Lopez 2021.md",
+    "RRL/Notes/UAV Comm Protocol.md",
+    "RRL/__Sources/Comparative_Performance_Analysis_of_Olsr_Batman-Adv_and_Babel_in_Uav_Mesh_Networks.pdf",
+    "Templates/Reviewed Works Synthesis.md",
+    "RRL/Summary of RRLs.md",
+    "RRL/Notes/Algorithms.md",
+    "RRL/RRL Summary/Son 2026.md",
+    "RRL/RRL Summary/Untitled 5.md",
+    "RRL/Notes/New Sources.md",
+    "RRL/RRL Summary/Diniz 2025.md",
+    "Pasted image 20261210153334.png",
     "RRL/__Sources/Images/Pasted image 20261201111847.png",
     "RRL/__Sources/Images/Pasted image 20261201035659.png",
     "RRL/__Sources/Images/Pasted image 20261202200536.png",

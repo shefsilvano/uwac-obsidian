@@ -26,7 +26,8 @@ Publication: ACM Computer Survey Vol. 58, No. 13
 > By establishing a central core control unit, which is capable of achieving the required formation, c==entralized control primarily regulates and oversees the flight movements of **every agent inside the system.**==
 
 
-* Similar to the **SDN Controller Application**
+* Similar to the **SDN Controller Application** if all UAV nodes are connected to the controller (already clarified)
+
 
 > ([[A Comprehensive Review on UAV Control Systems From Linear to Intelligent Approaches.pdf#page=8&annotation=1040R|p.8]])
 > The ability to ==guarantee the general uniformity of the system organization== is the main benefit of centralized control
